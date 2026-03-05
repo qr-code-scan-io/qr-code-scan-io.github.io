@@ -97,7 +97,10 @@ body {
 }
 .showcase .bg {
   position: absolute; inset: 0;
-  background: url('./bg.jpg') center/cover;
+  background-image: url('./bg.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
   filter: brightness(0.45) saturate(0.5) hue-rotate(200deg);
 }
 .showcase .tint {
